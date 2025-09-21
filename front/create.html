@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Post</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+<nav class="navbar">
+  <h1 class="logo">NS Blog</h1>
+  <div class="navbar-links">
+    <a href="index.html">Home</a>
+    <div id="navbar-user"></div>
+
+  </div>
+</nav>
+  <!-- Form -->
+  <div class="container">
+    <h2 class="section-title">✍️ Create a New Post</h2>
+    <form id="createForm">
+      <input type="text" id="title" placeholder="Enter post title" required>
+      <textarea id="content" placeholder="Write your post..." rows="6" required></textarea>
+      <button type="submit">Publish</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
